@@ -21,4 +21,5 @@ Object.setPrototypeOf(tesla,genericCar)
 // console.log(`tesla`,tesla);
 console.log(`tesla`,Object.getPrototypeOf(tesla));
 
-
+console.log(tesla.hasOwnProperty("driver"));
+console.log(tesla.hasOwnProperty("tyre"));

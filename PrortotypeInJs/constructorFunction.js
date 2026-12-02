@@ -9,10 +9,10 @@ function Car(make,model){
 }
 
 let myCar = new Car("Mercedes","G-WAGON")
-// console.log(myCar);
+console.log(myCar);
 
 let myNewCar = new Car("Mahindra","XUV700")
-// console.log(myNewCar);
+console.log(myNewCar);
 
 function Tea(type){
     this.type = type
@@ -50,4 +50,4 @@ function Drink(name){
 }
 
 let tea =new Drink("lemon")
-let cofee = Drink()
+let cofee = Drink("coffee")
